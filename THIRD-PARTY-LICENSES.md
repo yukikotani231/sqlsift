@@ -2742,7 +2742,7 @@ Used by:
 - [serde 1.0.228](https://github.com/serde-rs/serde)
 - [serde_core 1.0.228](https://github.com/serde-rs/serde)
 - [serde_derive 1.0.228](https://github.com/serde-rs/serde)
-- [serde_json 1.0.149](https://github.com/serde-rs/json)
+- [serde_json 1.0.157](https://github.com/serde-rs/json)
 - [serde_repr 0.1.20](https://github.com/dtolnay/serde-repr)
 - [syn 2.0.114](https://github.com/dtolnay/syn)
 - [syn 3.0.7](https://github.com/dtolnay/syn)
