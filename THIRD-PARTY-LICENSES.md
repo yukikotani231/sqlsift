@@ -2733,7 +2733,7 @@ Used by:
 - [linux-raw-sys 0.12.1](https://github.com/sunfishcode/linux-raw-sys)
 - [once_cell 1.21.3](https://github.com/matklad/once_cell)
 - [pin-project-internal 1.1.10](https://github.com/taiki-e/pin-project)
-- [pin-project-lite 0.2.16](https://github.com/taiki-e/pin-project-lite)
+- [pin-project-lite 0.2.19](https://github.com/taiki-e/pin-project-lite)
 - [pin-project 1.1.10](https://github.com/taiki-e/pin-project)
 - [proc-macro2 1.0.106](https://github.com/dtolnay/proc-macro2)
 - [quote 1.0.44](https://github.com/dtolnay/quote)

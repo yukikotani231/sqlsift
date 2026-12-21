@@ -30,7 +30,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## semver 7.7.4 (ISC)
+## semver 7.8.6 (ISC)
 
 ```text
 The ISC License
